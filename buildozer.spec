@@ -16,7 +16,7 @@ orientation = portrait
 fullscreen = 0
 
 android.archs = arm64-v8a,armeabi-v7a
-
+android.build_tools_version = 35.0.0
 [buildozer]
 
 log_level = 2
